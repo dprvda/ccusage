@@ -33,6 +33,7 @@ By default, ccusage scans these local conversation roots:
 - `~/.gemini/antigravity-backup/conversations/`
 - `~/.gemini/antigravity-acp/conversations/`
 - `~/.config/antigravity/conversations/`
+- `~/.t3/userdata/providers/antigravity/*/antigravity-acp/conversations/` (and `dev/`, plus `$T3CODE_HOME` when set)
 
 Each root is independent from Gemini CLI discovery. To use one or more custom
 roots, set `ANTIGRAVITY_DATA_DIR` to comma-separated directories. A configured

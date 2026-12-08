@@ -14,6 +14,7 @@ The adapter reads `.db` files below these default roots:
 - `~/.gemini/antigravity-backup/conversations/`
 - `~/.gemini/antigravity-acp/conversations/`
 - `~/.config/antigravity/conversations/`
+- `~/.t3/userdata/providers/antigravity/*/antigravity-acp/conversations/` (and `dev/`, plus `$T3CODE_HOME` when set)
 
 `ANTIGRAVITY_DATA_DIR` accepts one or more comma-separated data roots. Each
 root may contain a `conversations/` child or be the conversation directory
